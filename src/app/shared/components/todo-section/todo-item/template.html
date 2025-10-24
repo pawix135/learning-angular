@@ -1,0 +1,8 @@
+@let test = 15.55 | currency:"PLN" : 'symbol-narrow' ;
+
+<div id="todo" [class.completed]="todoItem.completed">
+  <h3>{{ todoItem.title }}</h3>
+  <button (click)="deleteTodo()">Remove</button>
+  <input type="checkbox" [checked]="todoItem.completed" (change)="toggleTodo()" /> Completed
+  <span>{{ test }}</span>
+</div>
